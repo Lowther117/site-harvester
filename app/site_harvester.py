@@ -2221,7 +2221,7 @@ class Harvester:
         # Bookmark outline — one clickable entry per captured page.
         for title, idx in starts:
             try:
-                writer.add_outline_item((title or "Page")[:120], idx)
+                writer.add_outline_item(title=(title or "Page")[:120], page_number=idx)
             except Exception:
                 pass
         try:
